@@ -1,4 +1,4 @@
-# EquateIt
+# ClassQuill
 
 We build software and services for the tutoring industry — a platform for the businesses running it, and a tutoring company that uses it every day.
 
